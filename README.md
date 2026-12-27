@@ -6,7 +6,9 @@
 
 **[今すぐ使う（無料）](https://unify-bot.github.io/discord-component-studio/)**
 
-![お知らせテンプレートの実際の編集画面](docs/screenshot.png)
+![操作イメージ（編集ブロック・プレビュー・JSON）](docs/editor-guide.svg)
+
+旧版の実画面は [参考画像](docs/screenshot.png) に残しています。最新の表示は公開デモをご確認ください。
 
 ## できること
 
